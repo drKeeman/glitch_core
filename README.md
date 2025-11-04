@@ -1,4 +1,4 @@
-# 🤖 AI Personality Drift Simulation
+# 🤖 AI Personality Drift Simulation-PROXIMO
 
 >> **What happens when AI personalities change? Now we can actually study it.**
 
